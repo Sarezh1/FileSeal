@@ -1,0 +1,112 @@
+*{
+	box-sizing: border-box;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	align-items: flex-start;
+	min-height: 100vh;
+	margin: 0;
+	background-color: #161625;
+	font-family: Arial, sans-serif;
+	padding-top: 50px;
+}
+
+#centerDiv {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 30px;
+}
+
+#Logo img {
+	height: 100px;
+	margin-right: 20px;
+}
+
+
+#Logo h1 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	color: #86aaf9;
+	letter-spacing: 2px;
+	font-size: 60px;
+}
+
+#Logo p {
+	font-size: 20px;
+	color: #d1d1d1;
+	text-align: center;
+}
+
+form {
+  background-color: transparent;
+  color: #8997b4;
+  padding: 2rem;
+  border-color: #2f3d5c;
+  border-top-width: 2px;
+  border-top-style: solid;
+  width: 125%;
+  max-width: 450px;
+  box-sizing: border-box;
+}
+
+form div {
+  margin-bottom: 1.25rem;
+}
+
+
+#userFile,
+#expectedHash,
+form button {
+	color: #d1d1d1;
+	width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #586992;
+  border-radius: 8px;
+  box-sizing: border-box;
+  padding: 0.5rem;
+  background-color: transparent;
+}
+
+#userFile::file-selector-button {
+  background-color: #2f3d5c;
+  color: #86aaf9;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-right: 10px;
+  
+}
+
+#expectedHash {
+  color: #d1d1d1;
+}
+
+#expectedHash::placeholder {
+  color: #8997b4;
+}
+
+
+form button {
+  background-color: transparent;
+  color: #86aaf9;
+  border: solid 2px #86aaf9;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #86aaf9;
+  color: #000;
+}
+
+h1, h2, h3, p {
+	font-size: 15px;
+	color: #d1d1d1;
+}
